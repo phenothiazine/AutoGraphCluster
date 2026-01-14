@@ -1,0 +1,9 @@
+fastembed
+onnxruntime
+networkx
+matplotlib
+pandas
+tqdm
+numpy<2
+scikit-learn
+pillow
